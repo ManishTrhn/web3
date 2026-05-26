@@ -1,0 +1,11 @@
+{
+  "name": "World Landscapes #3 - Japan",
+  "description": "A magnificent AI-generated view of Mount Fuji with cherry blossoms and a traditional pagoda in the foreground.",
+  "image": "https://raw.githubusercontent.com/ManishTrhn/web3/main/images/d928296e032babe3b01ca0b299482f05da5570d8fb381f7cf2315e2148bb8c05.png",
+  "attributes": [
+    { "trait_type": "Location", "value": "Fujiyoshida, Japan" },
+    { "trait_type": "Landmark", "value": "Mount Fuji" },
+    { "trait_type": "Time of Day", "value": "Morning" },
+    { "trait_type": "Owner", "value": "Professor" }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "World Landscapes #2 - Switzerland",
+  "description": "A breathtaking AI-generated view of the Matterhorn in Switzerland, reflected in a mountain lake.",
+  "image": "https://raw.githubusercontent.com/ManishTrhn/web3/main/images/8b479870bbe23c6e825fd63dea9af182cb2fc3e9d7943a882f69522aa725920c.png",
+  "attributes": [
+    { "trait_type": "Location", "value": "Zermatt, Switzerland" },
+    { "trait_type": "Landmark", "value": "Matterhorn" },
+    { "trait_type": "Time of Day", "value": "Daytime" },
+    { "trait_type": "Owner", "value": "Binome" }
+  ]
+}

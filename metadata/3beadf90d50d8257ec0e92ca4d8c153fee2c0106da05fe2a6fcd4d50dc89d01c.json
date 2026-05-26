@@ -1,0 +1,11 @@
+{
+  "name": "World Landscapes #1 - Paris",
+  "description": "A stunning AI-generated view of Paris at sunset, featuring the Eiffel Tower reflected on the Seine River.",
+  "image": "https://raw.githubusercontent.com/ManishTrhn/web3/main/images/7be85b233fd665fe032b41174e80374b7abe044cbf787fe0da9906d6caefb62e.png",
+  "attributes": [
+    { "trait_type": "Location", "value": "Paris, France" },
+    { "trait_type": "Landmark", "value": "Eiffel Tower" },
+    { "trait_type": "Time of Day", "value": "Sunset" },
+    { "trait_type": "Owner", "value": "Manish" }
+  ]
+}
